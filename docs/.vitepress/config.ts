@@ -1,6 +1,11 @@
 import { defineConfig } from 'vitepress'
 import { withPwa } from '@vite-pwa/vitepress'
 
+// The download links point at file types VitePress does not know (.xlsx for spreadsheets, .apkg for
+// Anki). Listing them keeps VitePress from treating those links as pages: no dead-link error at
+// build time, and the in-page router lets the browser download the file.
+process.env.VITE_EXTRA_EXTENSIONS ||= 'xlsx,apkg'
+
 // On GitHub Actions the site lives at https://<user>.github.io/<repo>/, so the
 // base path is derived from the repository name. Override with BASE=/ for a
 // custom domain or a user/organisation site.
@@ -11,7 +16,7 @@ const base =
 const config = defineConfig({
   title: 'Česky',
   description:
-    'Czech grammar notes, playful exercises built from your own workbook, and a tutor model that runs in your browser.',
+    'Czech grammar notes, flashcards for the A2 residency exam, playful exercises built from your own workbook, and a tutor model that runs in your browser.',
   lang: 'en',
   base,
   cleanUrls: true,
@@ -25,8 +30,10 @@ const config = defineConfig({
     nav: [
       { text: 'Grammar', link: '/grammar/', activeMatch: '/grammar/' },
       { text: 'Practice', link: '/practice/', activeMatch: '/practice/' },
+      { text: 'Flashcards', link: '/flashcards/', activeMatch: '/flashcards/' },
       { text: 'Listen', link: '/listen' },
       { text: 'Tutor', link: '/tutor' },
+      { text: 'Exam & resources', link: '/resources', activeMatch: '/resources' },
     ],
     sidebar: {
       '/grammar/': [
@@ -116,6 +123,13 @@ const pwa = {
     globIgnores: ['**/*cyrillic*', '**/*greek*', '**/*vietnamese*', '**/llm.worker*', '**/web-llm*', '**/chunks/lib.*'],
     navigateFallbackDenylist: [/^\/api\//],
     runtimeCaching: [
+      {
+        // The flashcard data is fetched when the Flashcards page opens; keep a copy for offline use.
+        urlPattern: ({ url, sameOrigin }: { url: URL; sameOrigin: boolean }) =>
+          sameOrigin && /\/flashcards\/[^/]+\.json$/.test(url.pathname),
+        handler: 'StaleWhileRevalidate' as const,
+        options: { cacheName: 'czech-flashcards', expiration: { maxEntries: 4 } },
+      },
       {
         urlPattern: ({ url, sameOrigin }: { url: URL; sameOrigin: boolean }) =>
           sameOrigin && /\/assets\/.*\.(js|wasm|css)$/.test(url.pathname),

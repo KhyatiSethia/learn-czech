@@ -4,17 +4,25 @@ title: Česky
 hero:
   name: Česky
   text: Czech, one rule and one drill at a time
-  tagline: Grammar notes you can search, exercises built from your own workbook, and a tutor that runs on your laptop.
+  tagline: Grammar notes you can search, flashcards for the A2 residency exam, exercises built from your own workbook, and a tutor that runs on your laptop.
   actions:
     - theme: brand
       text: Open the exercises
       link: /practice/
+    - theme: brand
+      text: Study the flashcards
+      link: /flashcards/
     - theme: alt
       text: Read the grammar notes
       link: /grammar/
+    - theme: alt
+      text: Exam & resources
+      link: /resources
 ---
 
 ## Where to start
+
+**Preparing for the permanent residency exam (A2)?** Learn the words with [the flashcards](/flashcards/): 3,377 cards covering the whole official A1–A2 word list, with audio and an example sentence each. Then take the official mock tests and use the free books on [Exam & resources](/resources).
 
 **New to Czech?** Begin with [sounds and spelling](/grammar/pronunciation), then [gender and number](/grammar/gender-number) and [the seven cases](/grammar/cases). The cases are the heart of the language, so give them time.
 

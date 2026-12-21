@@ -1,0 +1,84 @@
+# title: My phrases
+# description: Everyday sentences from my own workbook. English prompt, Czech answer.
+Hello | Dobrý den | Greet people
+Good morning! | Dobré ráno! | Greet people
+Good evening! | Dobrý večer! | Greet people
+Goodbye! | Na shledanou! | Greet people
+Good night! | Dobrou noc! | Greet people
+Hi! | Ahoj! | Greet people
+handsome boy | hezký kluk | Masculine
+pretty girl | hezká holka | Feminine
+nice city | hezké město | Neutral
+young girl | mladé děvče | Neutral
+that (m) | ten | Pronoun and articles
+that (f) | ta | Pronoun and articles
+that (n) | to | Pronoun and articles
+it | ten / to | Pronoun and articles
+those | to / Ty / Ti | Pronoun and articles; Describe you and people
+The | Ta | Pronoun and articles
+I am | já jsem | Describe you and people
+It is me! | Jsem to já! | Describe you and people
+You are | Jste | Describe you and people
+We are | Jsme / My jsme / Jíme | Describe you and people
+Are they (n) | Oni jsou | Describe you and people
+Are you | Jsi | Describe you and people
+are not | nejsou | Describe you and people
+you | Vy | Describe you and people
+We | My | Describe you and people
+How | Jak | Questions
+Who | Kdo | Questions
+What | Co | Questions
+Whose | Čí | Questions
+Where | Kde | Questions
+What like (m) | Jake | Questions
+What like (f) | Jaka | Questions
+What like | Jaky | Questions
+which | který | Questions
+why | proč | Questions
+castles | hrady | Plural
+Animals | Zvířata | Plural
+big (m) | velcí | Plural
+men | muži | Plural
+girls | holky | Plural
+children | děti | Plural
+big (f) | velky | Plural
+boy | hoch
+tall | vysoká
+person | osoba
+machine | mašina
+name | jméno
+wife | manželka
+man | manžel
+husband and wife | manželé
+people | lidé
+meat | maso
+apple | jablko
+bread | chléb
+you eat | jíš
+I eat | Jím
+eats | jí
+do you drink | Piješ / pijete
+He drinks | Pije
+has | má
+I drink | Piju
+we have | Máme / máme
+i do not eat | nejím
+i do not have | Nemám / nemám
+you are not eating | nejíš
+You do not have | Nemáš
+I do not drink | Já _ nepiju
+he does not drink | on nepije
+does not have | nemá
+you do not drink | Ty nepiješ
+do you have | Máte
+pear | hrušky
+are drinking | pijou
+are eating | jedí
+We are drinking | pijeme
+are you eating | Jíte
+is eating | jí
+just, only | jenom
+trochu | little
+jenom trochu | just a little | sentence
+ne moc dobře | not very well | sentence
+rozumíte dobře česky | you understand Czech very well | sentence

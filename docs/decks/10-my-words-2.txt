@@ -1,0 +1,953 @@
+# title: My words, part 2
+# description: The second half of the word list in my workbook. English prompt, Czech answer; the hint gives the gender.
+beard | plnovous | masculine
+cheek | tvář | feminine
+nose | nos | masculine
+tooth | zub | masculine
+wrinkle | vráska | feminine
+eyebrow | obočí
+eyelid | víčko
+eye | oko | feminine
+eyelash | řasa | feminine
+facial hair | vousy | masculine
+tongue | jazyk | masculine
+taste bud | chuťová buňka | feminine
+nostril | chřípí
+teeth | zuby | masculine
+lip | ret | masculine
+thigh | stehno
+calf | lýtko
+buttocks | hýždě | feminine
+toenail | nehet na noze
+heel | pata | feminine
+waist | pas | masculine
+kneecap | čéška | feminine
+groin | slabina | feminine
+Achilles' heel | Achilova šlacha | feminine
+shoulder | rameno
+forearm | předloktí
+thumb | palec | masculine
+pinkie | malíček | masculine
+middle finger | prostředníček | masculine
+index finger | ukazováček | masculine
+ring finger | prsteníček | masculine
+rib | žebro
+abdomen | břicho
+belly | břicho
+spine | páteř | feminine
+kidney | ledvina | feminine
+shoulder blade | lopatka | feminine
+soap | mýdlo
+scissors | nůžky
+bandage | obvaz | masculine
+disposable gloves | rukavice | feminine
+tweezers | pinzeta | feminine
+adhesive bandage | náplast | feminine
+adhesive tape | leukoplast | feminine
+bandaid | náplast | feminine
+body temperature | tělesná teplota | feminine
+take one's temperature | měřit teplotu
+operation | operace | feminine
+take one's pulse | měřit puls
+emergency room | ambulance | feminine
+give an injection | dát injekci
+nurse | zdravotní sestra | feminine
+medical doctor | doktorka medicíny / lékař | feminine; masculine
+doctor | doktor / lékař | masculine
+patient | pacient | masculine
+medical history | zdravotní karta | feminine
+insurance | pojištění
+X-ray | rentgen | masculine
+blood test | krevní test | masculine
+intravenous | nitrožilní
+hospital | nemocnice | feminine
+doctor's office | ordinace | feminine
+thermometer | teploměr | masculine
+needle | jehla | feminine
+shaving razor | holící strojek | masculine
+washcloth | žínka | feminine
+towel | ručník | masculine
+toothbrush | zubní kartáček | masculine
+toothpaste | zubní pasta | feminine
+shampoo | šampón | masculine
+conditioner | kondicionér | masculine
+deodorant | deodorant | masculine
+liquid soap | tekuté mýdlo
+shave | holit se
+comb | česat
+take a bath | koupat se
+gargle | kloktat
+blow-dry | fénovat
+infection | infekce | feminine
+sick | nemocný
+asthma | astma
+illness | nemoc | feminine
+allergy | alergie | feminine
+flu | chřipka | feminine
+burn | popálenina | feminine
+injury | zranění
+break | zlomit
+prescription | předpis | masculine
+medicine | lék / medicína | masculine
+cough syrup | sirup proti kašli | masculine
+aspirin | aspirin | masculine
+antibiotic | antibiotikum
+vaccine | vakcína | feminine
+cold medicine | lék proti chřipce | masculine
+pain | bolest | feminine
+rash | vyrážka | feminine
+headache | bolest hlavy | feminine
+nausea | žaludeční nevolnost | feminine
+fatigue | únava | feminine
+diarrhea | průjem | masculine
+itch | svědění
+symptom | příznak | masculine
+stomachache | bolest břicha | feminine
+fever | horečka | feminine
+sore throat | bolest v krku | feminine
+runny nose | rýma | feminine
+dizzy | malátná
+stuffy nose | ucpaný nos | masculine
+window | okno
+television | televize | feminine
+bookshelf | police na knihy | feminine
+bed | postel | feminine
+mirror | zrcadlo
+dresser | kredenc | feminine
+alarm clock | budík | masculine
+door | dveře | feminine
+remote control | dálkový ovladač | masculine
+desk | psací stůl | masculine
+furniture | nábytek | masculine
+footrest | trnož
+nightstand | noční stolek | masculine
+coffee table | konferenční stolek | masculine
+chair | židle | feminine
+sofa | pohovka | feminine
+dinner table | jídelní stůl
+table | stůl | masculine
+basement | sklep | masculine
+bedroom | ložnice | feminine
+toilet | záchod | masculine
+kitchen | kuchyň | feminine
+back door | zadní dveře
+bathroom | koupelna | feminine
+floor | podlaha | feminine
+wall | zeď | feminine
+ceiling | strop | masculine
+living room | obývací pokoj | masculine
+dining room | jídelna | feminine
+downstairs | přízemí
+attic | půda | feminine
+closet | skříň | feminine
+hallway | hala | feminine
+backyard | dvůr | masculine
+doorway | vchod | masculine
+room | pokoj | masculine
+grass | tráva | feminine
+entry | vchod | masculine
+garden | zahrada | feminine
+apartment | byt | masculine
+house | dům | masculine
+balcony | balkón | masculine
+home | domov | masculine
+microwave oven | mikrovlnná trouba | feminine
+refrigerator | lednice | feminine
+vacuum cleaner | vysavač | masculine
+washing machine | pračka | feminine
+DVD player | DVD přehrávač | masculine
+fan | větrák | masculine
+air conditioner | klimatizace | feminine
+stove | sporák | masculine
+electric rice cooker | elektrický rýžovar | masculine
+oven | trouba | feminine
+hair dryer | fén | masculine
+electric plug | elektrická zástrčka | feminine
+VCR | videorekordér | masculine
+record player | gramofon | masculine
+dishwasher | myčka nádobí | feminine
+power outlet | zásuvka | feminine
+power socket | zásuvka | feminine
+lamp | lampa | feminine
+carpet | koberec | masculine
+mat | rohožka | feminine
+wall clock | nástěnné hodiny
+kitchen table | kuchyňský stůl
+curtain | závěs | masculine
+rocking chair | houpací křeslo
+rug | koberec | masculine
+toolbox | schránka na nářadí | feminine
+tape measure | svinovací metr | masculine
+level | vodováha | feminine
+screw | šroub
+screwdriver | šroubovák | masculine
+hammer | kladivo
+saw | pila | feminine
+wipe | utřít
+dry | suchý
+dust | prach | masculine
+vacuum | vysávat
+sweep | zametat
+put away | uklízet
+mop | vytírat
+take out | vynést
+light bulb | žárovka | feminine
+battery | baterie | feminine
+toilet paper | toaletní papír | masculine
+Scotch tape | izolepa | feminine
+garbage pail | odpadkový koš | masculine
+candle | svíčka | feminine
+tissue | kapesník | masculine
+lighter | zapalovač | masculine
+sponge | mycí houba | feminine
+ashtray | popelník | masculine
+coat hanger | ramínko na šaty
+bottle opener | otvírák na lahve | masculine
+can opener | otvírač konzerv | masculine
+dumpster | popelnice | feminine
+frying pan | pánev na smažení | feminine
+cutting board | prkýnko
+sink | umyvadlo
+bowl | mísa | feminine
+kettle | konvice | feminine
+pot | hrnec | masculine
+unsatisfied | nespokojený
+scared | vystrašený
+dislike | nelíbit se
+younger brother | mladší bratr | masculine
+older brother | starší bratr | masculine
+younger sister | mladší sestra | feminine
+older sister | starší sestra | feminine
+grandmother | babička | feminine
+grandfather | dědeček | masculine
+husband | manžel | masculine
+wife | manželka | feminine
+son | syn | masculine
+daughter | dcera | feminine
+boss | šéf / šéfová | masculine; feminine
+Mr. | Pan | masculine
+Mrs. | Paní | feminine
+colleague | kolega | masculine
+classmate | spolužák | masculine
+woman | žena | feminine
+man | muž | masculine
+girlfriend | přítelkyně | feminine
+boyfriend | přítel | masculine
+partner | partner | masculine
+child | dítě
+neighbor | soused | masculine
+youth | mládí
+elderly | staří lidé
+friend | přítel | masculine
+adult | dospělý
+baby | miminko
+senior citizen | důchodce | masculine
+girl | dívka | feminine
+boy | chlapec | masculine
+newborn baby | novorozeně
+afraid | bát se
+upset | rozčilený
+lonely | osamělý
+worry | dělat si starosti
+anxious | znepokojený / nervózní
+proud | pyšný
+like | mít rád
+interested | zaujatý
+relaxed | uvolněný
+short-tempered | vznětlivý
+polite | zdvořilý
+overbearing | panovačný
+strict | přísný
+outstanding | vynikající
+great | skvělá
+open | otevřený / otevřít
+clever | chytrý
+remarkable | pozoruhodný
+lively | čilý
+cunning | prohnaný / lstivý
+sly | prohnaný / lstivý
+active | aktivní
+honest | čestný
+bird | pták | masculine
+cricket | cvrček | masculine
+hamster | křeček | masculine
+dog | pes | masculine
+cat | kočka | feminine
+horse | kůň | masculine
+landlord | domácí | masculine
+dormitory | kolej | feminine
+apartment building | činžovní dům | masculine
+city | velkoměsto
+farm | farma | feminine
+country | venkov | masculine
+village | vesnice | feminine
+town | město
+suburb | předměstí
+frog | žába | feminine
+newt | čolek | masculine
+emu | pštros | masculine
+platypus | ptakopysk | masculine
+kangaroo | klokan | masculine
+koala | koala | feminine
+wombat | vombat | masculine
+lion | lev | masculine
+cheetah | gepard | masculine
+jaguar | jaguár | masculine
+tiger | tygr | masculine
+lioness | lvice | feminine
+cow | kráva | feminine
+pig | vepř | masculine
+sheep | ovce | feminine
+goat | koza | feminine
+owl | sova | feminine
+raccoon | mýval | masculine
+beaver | bobr | masculine
+eagle | orel | masculine
+bear | medvěd | masculine
+deer | jelen | masculine
+buffalo | buvol | masculine
+wolf | vlk | masculine
+fox | liška | feminine
+gorilla | gorila | feminine
+wild boar | divoké prase
+bat | netopýr | masculine
+anteater | mravenečník | masculine
+chimpanzee | šimpanz | masculine
+elephant | slon | masculine
+giraffe | žirafa | feminine
+zebra | zebra | feminine
+monkey | opice | feminine
+rhinoceros | nosorožec | masculine
+rooster | kohout | masculine
+turkey | krůta | feminine
+pigeon | holub | masculine
+duck | kachna | feminine
+crow | vrána | feminine
+quail | křepelka | feminine
+vulture | sup | masculine
+peacock | páv | masculine
+crane | jeřáb | masculine
+swan | labuť | feminine
+seagull | racek | masculine
+cockroach | šváb | masculine
+mosquito | komár | masculine
+bee | včela | feminine
+fly | moucha
+gnat | komár | masculine
+spider | pavouk | masculine
+ant | mravenec | masculine
+beetle | brouk | masculine
+cicada | cikáda | feminine
+bug | hmyz | masculine
+firefly | světluška | feminine
+inchworm | píďalka | feminine
+ladybug | beruška | feminine
+worm | červ | masculine
+caterpillar | housenka | feminine
+hill | kopec | masculine
+archipelago | souostroví
+mainland | pevnina | feminine
+mountain | hora | feminine
+beach | pláž | feminine
+mountain range | pohoří
+rain forest | deštný prales | masculine
+island | ostrov | masculine
+forest | les | masculine
+river | řeka | feminine
+pond | rybník | masculine
+marsh | mokřina | feminine
+ocean | oceán | masculine
+strait | průliv | masculine
+seaside | pobřeží
+lake | jezero
+field | pole
+grassland | pastvina | feminine
+wasteland | pustina | feminine
+sky | obloha | feminine
+waterfall | vodopád | masculine
+desert | poušť | feminine
+soil | půda | feminine
+dirt | hlína | feminine
+rock | kámen | masculine
+rose | růže | feminine
+flower | květina | feminine
+lily | lilie | feminine
+sunflower | slunečnice | feminine
+dandelion | pampeliška | feminine
+rabbit | králík | masculine
+seal | tuleň / zpečetit | masculine; feminine
+octopus | chobotnice | feminine
+shark | žralok | masculine
+whale | velryba | feminine
+dolphin | delfín | masculine
+urchin | mořský ježek | masculine
+fur seal | lachtan | masculine
+stingray | rejnok | masculine
+squid | sépie | feminine
+jellyfish | medúza | feminine
+drought | sucho
+tsunami | cunami | feminine
+avalanche | lavina | feminine
+fire | požár | masculine
+earthquake | zemětřesení
+sandstorm | písečná bouře | feminine
+leaf | list | masculine
+bloom | kvést
+wilt | vadnout
+branch | větev | feminine
+tree | strom | masculine
+bush | keř | masculine
+seed | semínko
+weed | plevel | masculine
+snake | had | masculine
+turtle | želva | feminine
+crocodile | krokodýl | masculine
+lizard | ještěrka | feminine
+alligator | aligátor | masculine
+oak tree | dub | masculine
+maple tree | javor | masculine
+root | kořen | masculine
+pine tree | borovice | feminine
+cedar tree | cedr | masculine
+willow tree | vrba | feminine
+sun | slunce
+weather | počasí
+degree | stupeň | masculine
+aquarium | akvárium
+contraband | pašované zboží
+quarantine | karanténa | feminine
+customs | celnice | feminine
+declaration form | celní prohlášení
+illegal | nelegální
+tax-free | nezdaněný
+entry card | vstupní karta
+re-entry permit | povolení k návratu
+nationality | státní příslušnost | feminine
+visa | vízum
+passport | pas | masculine
+inspect | prohlédnout
+confiscate | zabavit
+declare | proclít
+pay taxes | platit daně
+fill out | vyplnit
+visit relatives | navštívit příbuzné
+small bill | malá bankovka | feminine
+convert | vyměnit / rozměnit / směnit
+exchange rate | směnný kurs | masculine
+foreign exchange | cizí měna | feminine
+traveler's check | cestovní šek | masculine
+Japanese Yen | japonský jen | masculine
+Euro | euro
+British Pound | britská libra | feminine
+United States Dollar | americký dolar | masculine
+currency | měna | feminine
+bank | banka | feminine
+suspense | napětí
+cartoon | animovaný film | masculine
+animation | animace | feminine
+film | film | masculine
+mystery | záhada | feminine
+romantic comedy | romantická komedie | feminine
+drama | drama
+performance | představení
+documentary | dokument | masculine
+stage play | divadelní hra | feminine
+voice actor | dabérka | feminine
+star | hvězda | feminine
+audiobook | audio kniha | feminine
+video game | videohra | feminine
+TV show | televizní pořad | masculine
+run | běžet
+jump | skákat
+kick | kopnout
+jogging | běhání
+flight attendant | letuška | feminine
+seat | sedadlo
+economy class | turistická třída | feminine
+flight | let | masculine
+luggage | zavazadlo
+boarding pass | palubní karta | feminine
+departure gate | odletová brána | feminine
+departure | odlet | masculine
+arrival | přílet | masculine
+flight number | číslo letu
+chess | šachy | masculine
+poker | poker | masculine
+calligraphy | kaligrafie | feminine
+dance | tančit
+sing a song | zpívat píseň
+play a musical instrument | hrát na hudební nástroj
+rock music | rocková hudba | feminine
+take a picture | vyfotit
+surf the net | surfovat na internetu
+collect stamps | sbírat známky
+stamp | známka / dopisní známka | feminine
+ice skating | bruslení
+language | jazyk | masculine
+martial arts | bojová umění
+play chess | hrát šachy
+play poker | hrát pokr
+enjoy a hobby | těšit se ze zálib
+work out | cvičit / cvičení
+traveling | cestování
+exercising | cvičení
+reading | čtení
+playing cards | hraní karet
+lobby | vestibul | masculine
+single bed | jednolůžko
+double bed | dvoulůžko
+wake-up service | buzení telefonem
+suite | apartmá
+no vacancy | obsazeno
+room service | pokojová služba | feminine
+hotel | hotel | masculine
+front desk | recepce | feminine
+lounge | salonek | masculine
+laundry service | prádelní služba | feminine
+sign in | přihlásit se / zapsat se
+check in | přihlásit se / zapsat se
+electronic key | elektronický klíč | masculine
+check out | odhlásit se
+room number | číslo pokoje
+room key | klíč od pokoje | masculine
+reservation | rezervace | feminine
+wake-up call | buzení telefonem
+vacancy | volné místo
+sports | sport | masculine
+park | park / parkoviště | masculine
+playground | hřiště
+pool | bazén | masculine
+picnic | piknik | masculine
+flower garden | květinová zahrada
+welcome | Vítejte.
+Make yourself at home. | Chovejte se jako doma.
+My name isâ€¦ | Jmenuji se...
+Hi. | Ahoj.
+Sorry to keep you waiting. | Promiňte/ že jste museli čekat.
+How have you been? | Jak se vám vede?
+This is for you. | To je pro tebe.To je pro Vás. (polite form)
+knock | klepat
+You're welcome. | Není zač.
+Long time no see. | Dlouho jsme se neviděli.
+This is (person's name). | To je (jméno osoby).
+professional athlete | profesionální sportovec | masculine
+winner | vítěz | masculine
+loser | poražený | masculine
+Olympics | olympiáda | feminine
+World Cup | světový pohár | masculine
+champion | šampión | masculine
+stadium | stadion | masculine
+cheer | povzbuzovat
+semi-final | semifinále
+competition | soutěž | feminine
+game | zápas
+lose | prohrát
+win | vyhrát
+championship contest | mistrovství | masculine
+team | tým | masculine
+athlete | atlet | masculine
+player | hráč | masculine
+manager | manažer | masculine
+mixed martial arts | smíšená bojová umění
+ping pong | stolní tenis | masculine
+gymnastics | gymnastika | feminine
+running | běhání
+swimming | plavání
+horseback riding | jízda na koni | feminine
+skiing | lyžování
+track and field | atletický
+tennis | tenis | masculine
+badminton | bedminton | masculine
+marathon | maraton | masculine
+golf | golf | masculine
+boxing | box | masculine
+cycling | cyklistika | feminine
+auto racing | závody automobilů
+baseball | baseball | masculine
+ice hockey | lední hokej | masculine
+volleyball | volejbal | masculine
+basketball | košíková | feminine
+soccer | fotbal | masculine
+football | americký fotbal / fotbal | masculine
+question | otázka | feminine
+letter | písmeno / dopis | masculine
+student | student | masculine
+teacher | učitelka | feminine
+script | scénář | masculine
+verb | sloveso
+noun | podstatné jméno
+character | znak | masculine
+adjective | přídavné jméno
+read aloud | číst nahlas
+repeat | opakovat
+lesson | lekce | feminine
+English | angličtina | feminine
+incorrect | chybný
+correct | správný / opravit
+written composition | písemná kompozice | feminine
+ticket | jízdenka / lístek | feminine; masculine
+guide | průvodce | masculine
+tour guide | průvodce | masculine
+tourist | turista | masculine
+itinerary | itinerář | masculine
+guidebook | turistický průvodce | masculine
+tour bus | zájezdový autobus | masculine
+tour | cestovat
+temple | chrám | masculine
+mosque | mešita | feminine
+church | kostel | masculine
+statue | socha | feminine
+palace | palác | masculine
+exit | východ | masculine
+directions | směr | masculine
+tourist attraction | turistická atrakce | feminine
+map | mapa | feminine
+arrange | zařídit
+suitcase | kufr | masculine
+travel agency | cestovní kancelář | feminine
+entrance | vchod | masculine
+go sightseeing | jít na prohlídku / prohlížet
+sightsee | jít na prohlídku / prohlížet
+accompany | doprovodit
+agenda | program | masculine
+zoo | zoologická zahrada | feminine
+homework | domácí úkol | masculine
+dictation | diktát | masculine
+whiteboard | bílá tabule | feminine
+blackboard | tabule | feminine
+projector | projektor | masculine
+test | test | masculine
+quiz | kvíz | masculine
+pen | pero
+notebook | zápisník | masculine
+pencil | tužka | feminine
+eraser | guma | feminine
+lecture | vyučovat
+class | hodina | feminine
+textbook | učebnice | feminine
+problem | příklad | masculine
+chalk | křída | feminine
+paper | papír | masculine
+marker | fix | masculine
+dictionary | slovník | masculine
+classroom | třída | feminine
+school | škola | feminine
+school chair | židle | feminine
+school desk | lavice | feminine
+late | pozdě
+arrive | přijít
+attend a lecture | chodit na prednášku
+answer | odpovědět
+teach | učit
+take a test | dělat zkoušku
+ask | ptát se
+be late | přijít pozdě
+make a sentence | utvořit větu
+close | zavřít
+underline | podtrhnout
+erase | smazat
+listen | poslouchat
+pass a test | udělat zkoušku
+absent | chybět
+Slower/ please. | Pomaleji prosím.
+I don't understand. | Nerozumím.
+Once again/ please. | Ještě jednou prosím.
+It's difficult. | Je to složité.
+clerk | prodavačka | masculine
+police officer | policista | masculine
+policeman | policista | masculine
+office worker | úředník | masculine
+farmer | farmář | masculine
+housewife | žena v domácnosti / hospodyně | feminine
+homemaker | žena v domácnosti / hospodyně | feminine
+factory worker | tovární dělník | masculine
+engineer | inženýr | masculine
+firefighter | hasič | masculine
+secretary | sekretářka | feminine
+company worker | zaměstnanec firmy | masculine
+businessman | obchodník | masculine
+professor | profesor | masculine
+programmer | programátor | masculine
+salesman | prodejce | masculine
+banker | bankéřka | feminine
+designer | návrhář
+artist | umělec | masculine
+soldier | voják | masculine
+entrepreneur | podnikatel | masculine
+construction worker | stavební dělník | masculine
+mechanic | mechanik | masculine
+office | kancelář | feminine
+coworker | spolupracovnice | feminine
+document | dokument | masculine
+fax machine | fax | masculine
+copy machine | kopírka | feminine
+router | router | masculine
+envelope | obálka | feminine
+DVD | DVD
+staple | sešívací spona | feminine
+stapler | sešívačka | feminine
+paper clip | kancelářská sponka | feminine
+CD | CD
+folder | složka | feminine
+elementary school | základní škola | feminine
+middle school | škola druhého stupně | feminine
+high school | střední škola | feminine
+university | univerzita | feminine
+college | vysoká škola | feminine
+tuition fee | školné
+library | knihovna | feminine
+gym | tělocvična | feminine
+school year | školní rok | masculine
+school holiday | školní prázdniny
+vacation | prázdniny | masculine
+summer vacation | letní prázdniny
+summer school | letní škola | feminine
+final | závěrečná zkouška | feminine
+principal | ředitel | masculine
+backpack | batoh | masculine
+tack | špendlík | masculine
+ballpoint pen | propisovací tužka | feminine
+mechanical pencil | mechanická tužka | feminine
+ruler | pravítko
+lead | tuha | feminine
+glue | lepidlo
+pencil lead | tuha | feminine
+finish work | dokončit práci
+enterprise | podnik | masculine
+assign | uložit
+overtime | přesčas | masculine
+subordinate | podřízený
+supervise | dohlížet
+shift | směna | feminine
+retire | odejít do důchodu
+translate | přeložit
+alphabet | abeceda | feminine
+word | slovo
+sentence | věta | feminine
+linguistics | lingvistika | feminine
+phrase | fráze | feminine
+birthday | narozeniny
+graduation | promoce | feminine
+promotion | povýšení
+anniversary | výročí
+funeral | pohřeb | masculine
+travel | cestovat
+graduate | promovat
+wedding | svatba | feminine
+be born | narodit se
+get a job | najít práci
+die | zemřít
+job | zaměstnání
+birth | narození
+engage | zasnoubit se
+marry | brát se
+festival | festival | masculine
+ceremony | obřad | masculine
+religion | náboženství
+Islam | islám | masculine
+Protestantism | protestanství
+Catholicism | katolicismus
+Hinduism | hinduismus | masculine
+Buddhism | budhismus | masculine
+Taoism | taoismus | masculine
+Bible | bible | feminine
+Quran | korán | masculine
+priest | kněz | masculine
+Judaism | judaismus | masculine
+history | dějepis | masculine
+geography | zeměpis | masculine
+politics | politologie | feminine
+biology | biologie | feminine
+chemistry | chemie | feminine
+physics | fyzika | feminine
+economics | ekonomika | feminine
+computer science | počítačová věda | feminine
+education | vzdělání
+earth science | věda o Zemi | feminine
+science | věda | feminine
+sociology | sociologie | feminine
+math | matematika | feminine
+economy | ekonomie | feminine
+law | právo
+Pacific Ocean | Tichý oceán | masculine
+Atlantic Ocean | Atlantický oceán | masculine
+Arctic Ocean | Severní ledový oceán | masculine
+Indian Ocean | Indický oceán | masculine
+Southern Ocean | Jižní oceán | masculine
+Brussels | Brusel | masculine
+Mexico City | Mexico City
+Madrid | Madrid | masculine
+New Delhi | Nové Dilí
+Tokyo | Tokio
+Beijing | Peking | masculine
+London | Londýn | masculine
+Washington D.C. | Washington | masculine
+Toronto | Toronto
+Paris | Paříž | feminine
+Sydney | Sydney
+Bangkok | Bangkok | masculine
+Berlin | Berlín | masculine
+Seoul | Soul | masculine
+Los Angeles | Los Angeles
+New York | New York | masculine
+Rome | Řím | masculine
+Dubai | Dubaj | feminine
+Moscow | Moskva | feminine
+Australia | Austrálie | feminine
+Antarctica | Antarktida | feminine
+Asia | Asie | feminine
+Africa | Afrika | feminine
+Europe | Evropa | feminine
+North America | Severní Amerika | feminine
+South America | Jižní Amerika | feminine
+China | Čína | feminine
+United States of America | Spojené Státy Americké | masculine
+India | Indie | feminine
+France | Francie | feminine
+England | Anglie | feminine
+Canada | Kanada | feminine
+Italy | Itálie | feminine
+Russia | Rusko
+Japan | Japonsko
+South Korea | Jižní Korea | feminine
+Brazil | Brazílie | feminine
+Portugal | Portugalsko
+Spain | Španělsko
+Mexico | Mexiko
+Argentina | Argentina | feminine
+Egypt | Egypt | masculine
+Singapore | Singapur | masculine
+first class | první třída | feminine
+airplane | letadlo
+seat belt | bezpečnostní pás | masculine
+seat number | číslo sedadla
+pillow | polštář | masculine
+flotation device | vztlakový prostředek | masculine
+life jacket | záchranná vesta | feminine
+time difference | časová změna | feminine
+motion sickness | žaludeční nevolnost | feminine
+blanket | přikrývka | feminine
+sick bag | sáček | masculine
+earphones | sluchátka
+cabin | kabina | feminine
+overhead storage compartment | horní úložný prostor | masculine
+emergency exit | nouzový východ | masculine
+aisle seat | sedadlo do uličky
+window seat | sedadlo u okna
+pilot | pilot | masculine
+freight | přepravovat
+terminal | terminál | masculine
+cancel | zrušit
+currency exchange | výměna peněz | feminine
+luggage pickup | vyzvedávání zavazadel
+plane ticket | letenka | feminine
+board | nastoupit
+boarding gate | nástupní brána | feminine
+confirm | potvrdit
+delayed | zpožděný
+reserve | rezervovat
+land | přistát
+duty-free | bezcelný
+hangar | hangár | masculine
+post office | pošta | feminine
+convenience store | samoobsluha | feminine
+police station | policejní stanice | feminine
+pharmacy | lékárna | feminine
+bakery | pekárna | feminine
+movie theater | kino
+rent | pronajmout
+fire escape | požární východ | masculine
+elevator | výtah | masculine
+tower | věž | feminine
+building | budova | feminine
+superintendent | správce
+skyscraper | mrakodrap | masculine
+escalator | eskalátor | masculine
+yard | zahrada
+mailbox | poštovní schránka | feminine
+stationery | papírnictví
+write a letter | napsat dopis
+parcel | balík | masculine
+address | adresa | feminine
+post a letter | odeslat dopis
+express letter | spěšný dopis / expresní pošta | masculine; feminine
+express mail | spěšný dopis / expresní pošta | masculine; feminine
+certified mail | doporučená pošta | feminine
+recipient | adresát | masculine
+consignee | příjemce | masculine
+airmail | letecká pošta | feminine
+stamp on a letter | známka / dopisní známka | feminine
+mailman | pošťák | masculine
+mail | pošta | feminine
+subway | metro
+train | vlak | masculine
+bus | autobus | masculine
+trolley car | trolejbus | masculine
+fare | jízdné
+bus stop | autobusová zastávka | feminine
+corner | roh | masculine
+sidewalk | chodník | masculine
+right turn | odbočení vpravo
+left turn | odbočení vlevo
+intersection | křižovatka / rozcestí | feminine
+crossroad | křižovatka / rozcestí | feminine
+overpass | nadjezd | masculine
+turn a corner | zahnout za roh
+crowded | přeplněný
+bridge | most | masculine
+traffic jam | dopravní zácpa | feminine
+roundabout | kruhový objezd | masculine
+red light | červené světlo
+stop sign | stopka | feminine
+speed limit | omezená rychlost | feminine
+highway | dálnice | feminine
+road | cesta | feminine
+street | ulice | feminine
+traffic light | semafor | masculine
+turn | zatočit
+one way | jednosměrka | feminine
+overhead walkway | nadchod | masculine
+sign | značka | feminine
+roundtrip | cesta tam a zpět | feminine
+ticket window | prodej jízdenek | masculine
+luggage check | kontrola zavazadel | feminine
+express train | expresní vlak | masculine
+local train | místní vlak | masculine
+timetable | jízdní řád | masculine
+ticket inspection | kontrola jízdenek | feminine
+ticket gate | turniket | masculine
+bullet train | rychlovlak | masculine
+platform | nástupiště
+train number | číslo vlaku
+conductor | výpravčí | masculine
+train track | trať | feminine
+dining car | jídelní vůz | masculine
+handicapped seating | sedadla pro tělesně postižené
+hold onto the handrail | držet se držadla
+give up a seat | vzdát se sedadla
+waiting room | čekárna | feminine
+stop | zastávka | feminine
+train station | nádraží
+ticket machine | automat na jízdenky | masculine
+ticket booth | pokladna | feminine
+ride | jet
+ferry | trajekt
+transfer | přesednout
+pay money | platit peníze
+driver | řidič | masculine
+metro | metro
+taxi | taxík | masculine
+bicycle | jízdní kolo
+monorail | jednokolejka | feminine
+passenger | cestující | masculine
+license | ričičský průkaz | masculine
+motorbike | motocykl | masculine
+motorcycle | motocykl | masculine
+scooter | skútr | masculine
+cable car | tramvaj | feminine
+vehicle | dopravní prostředek | masculine
+boat | loď | feminine
+helicopter | helikoptéra | feminine
+truck | nákladní auto
+moped | moped | masculine
+get in a car | nastoupit do auta
