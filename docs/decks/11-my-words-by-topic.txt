@@ -1,0 +1,228 @@
+# title: My words by topic
+# description: Frequent words, body parts and other groups from my workbook. The hint names the group.
+is (3rd person singular of být) | je | Most Frequent Words
+I am | jsem | Most Frequent Words
+so, then, well | tak | Most Frequent Words
+me | mi / mě | Most Frequent Words
+you are | jsi / jste | Most Frequent Words
+here | tady / tu | Most Frequent Words
+him | ho / mu | Most Frequent Words
+like, as | jako | Most Frequent Words
+yeah | jo | Most Frequent Words
+we are | jsme | Most Frequent Words
+would | by | Most Frequent Words
+you | tě / tebe | Most Frequent Words
+good | dobře | Most Frequent Words
+something | něco | Most Frequent Words
+was | byl / bylo / byla | Most Frequent Words
+are | jsou | Most Frequent Words
+now | teď / ted' | Most Frequent Words
+nothing | nic | Most Frequent Words
+will be | bude | Most Frequent Words
+this | tohle | Most Frequent Words
+I would | bych | Most Frequent Words
+still | ještě | Most Frequent Words
+her | ji | Most Frequent Words
+that | tom | Most Frequent Words
+Please | prosím / Prosím (Proseem) | Most Frequent Words; Important Phrases
+often | často | Most Frequent Words
+all | všechno | Most Frequent Words
+than | než | Most Frequent Words
+if, whether | jestli | Most Frequent Words
+never | nikdy | Most Frequent Words
+had | měl | Most Frequent Words
+I think | myslím | Most Frequent Words
+much | moc | Most Frequent Words
+thereby | tím | Most Frequent Words
+so | takže | Most Frequent Words
+pull | sem | Most Frequent Words
+whole, entire | celý | Most Frequent Words
+also, too | taky / také | Most Frequent Words
+I don't know | nevím | Most Frequent Words
+only, just | jen | Most Frequent Words
+probably, perhaps | asi | Most Frequent Words
+therefore, so | tedy | Most Frequent Words
+after all, surely | přece | Most Frequent Words
+mainly, above all | hlavně | Most Frequent Words
+quite, fairly | docela | Most Frequent Words
+hopefully, perhaps | snad | Most Frequent Words
+at all | vůbec | Most Frequent Words
+Hello | Dobrý den / Ahoj (Ahoy) | Important Phrases
+Goodbye | Na shledanou (Nahskledahno) / Měj se/Mějte se | Important Phrases
+Good morning | Dobré ráno (Dobreh rahno) | Important Phrases
+Good afternoon | Dobré odpoledne (Dobreh otpoeledneh) | Important Phrases
+Good night | Dobrou noc (Dobrow nots) | Important Phrases
+Thank you | Děkuji (Dyekooyi) | Important Phrases
+You are welcome | Není zač (Nenee zatch) | Important Phrases
+See you later | Nashle (Naskhle) / Uvidíme se | Important Phrases
+It's nice to meet you | Těší mě (Tyeshee mie) | Important Phrases
+How are you? | Jak se máte (Yak seh mahte) | Important Phrases
+Very well and you? | Dobře a vy? (Dobreh a vee?) | Important Phrases
+I am doing good/bad. | Mám se dobře/špatně. | Important Phrases
+I feel bad/bad. | Je mi blbě /špatně. | Important Phrases
+Yes | Ano (Ano) | Important Phrases
+No | Ne (Neh) | Important Phrases
+Mrs. | Paní (panee) | Important Phrases
+Mr. | Pan (Pahn) | Important Phrases
+Miss | Slečna (Sletchnah) | Important Phrases
+I'm sorry, Excuse me | Promiňte (Promeenteh) | Important Phrases
+It's not necessary | To nemusíte (Toh nemuseeteh) | Important Phrases
+Of course | Samozřejmě (Samozreyimeh) | Important Phrases
+Today | Dnes (Duhness) | Important Phrases
+Tomorrow | Zítra (Zeetrah) | Important Phrases
+Yesterday | Včera (Ftcherah) | Important Phrases
+Why? | Proč? (Protch) | Important Phrases
+Same here | Tady taky (Tardy tahkee) | Important Phrases
+Maybe | Možná (Mozhnah) | Important Phrases
+Slower please | Pomaleji prosím (Pomaleyi proseem) | Important Phrases
+I don't speak Czech | Nemluvím česky (Nemloovim tscheskee) | Important Phrases
+Do you speak English? | Mluvíte anglicky? (Mlooveete angleetskee) | Important Phrases
+I don't understand | Nerozumím (Nerozumeem) | Important Phrases
+Please repeat | Prosí zopakujte to (Proseem zowpahkooyeteh toe) | Important Phrases
+Where are you from? | Odkud jste? (Otkoot yisteh) | Important Phrases
+I am from the United States | Jsem ze Spojených Států (Yisem zeh Spoyieneekh Stahtoo) | Important Phrases
+I am from India. | Jsem z Indie. | Important Phrases
+What is your name? | Jak se jmenujete? (Yak seh yimenooyeteh) | Important Phrases
+My name is Sydney | Jmenuji se Sydney (Yimenooyi seh Sydney) | Important Phrases
+What is this? | Co je to? (Tso yeh toe) | Important Phrases
+I am American | Jsem Američanka (Yisem Ameritchankah) | Important Phrases
+So-so | Tak tak | Important Phrases
+I would like to | Chtěl/Chtěla bych | Important Phrases
+I will have | Dám si | Important Phrases
+With permission (to pass/excuse) | s dovolením | Important Phrases
+I like it. | Líbí se mi to | Important Phrases
+I agree | Souhlasím | Important Phrases
+No way! | Ani náhodou! | Important Phrases
+That’s great. | To je skvělý. | Important Phrases
+You're welcome. | Není zač | Important Phrases
+Apologizing | Omlouvám se | Important Phrases
+Nothing happened. | Nic se nestalo. | Important Phrases
+Never mind | Nevadí | Important Phrases
+Don't be mad but I won't do it. | Nezlob se ale neudělám to. | Important Phrases
+Congratulations | Všechno nejlepší / Gratuluju | Important Phrases
+Have a good day/have fun | Měj se dobře/pěkně | Important Phrases
+Shit! (Bad word don't use it just FYI) | Ty vole. | Important Phrases
+to be | být | Verbs
+to have | mít | Verbs
+to go | jít | Verbs
+to do | dělat | Verbs
+to want | chtít | Verbs
+must, have to | muset | Verbs
+can, to be able | moci | Verbs
+to see | vidět | Verbs
+to know | vědět | Verbs
+north | sever | Directions and Place
+south | jih | Directions and Place
+east | východ | Directions and Place
+west | západ | Directions and Place
+up | nahoru | Directions and Place
+down | dolů | Directions and Place
+to the right | doprava | Directions and Place
+to the left | doleva | Directions and Place
+straight ahead | rovně | Directions and Place
+forward | dopředu | Directions and Place
+backward | dozadu | Directions and Place
+street | ulice | Directions and Place
+square | náměstí | Directions and Place
+corner | roh | Directions and Place
+intersection/crossroad | křižovatka | Directions and Place
+station | stanice | Directions and Place
+stop (bus, tram) | zastávka | Directions and Place
+center (downtown) | centrum | Directions and Place
+around | okolo / kolem | Directions and Place
+house | dům | Types of Housing
+apartment/flat | byt | Types of Housing
+room | pokoj | Types of Housing
+cottage | chalupa | Types of Housing
+floor (story) | patro | Types of Housing
+living room | obývací pokoj | Rooms in a House
+bedroom | ložnice | Rooms in a House
+kitchen | kuchyň | Rooms in a House
+bathroom | koupelna | Rooms in a House
+toilet | záchod / toaleta | Rooms in a House
+hallway | chodba | Rooms in a House
+study/office | pracovna | Rooms in a House
+children’s room | dětský pokoj | Rooms in a House
+basement/cellar | sklep | Rooms in a House
+attic | půda | Rooms in a House
+table | stůl | Furniture & Appliances
+chair | židle | Furniture & Appliances
+bed | postel | Furniture & Appliances
+wardrobe | skříň | Furniture & Appliances
+sofa, couch | pohovka / gauč | Furniture & Appliances
+pillow | polštář | Furniture & Appliances
+carpet, rug | koberec | Furniture & Appliances
+lamp | lampa | Furniture & Appliances
+TV | televize | Furniture & Appliances
+computer | počítač | Furniture & Appliances
+fridge | lednička | Furniture & Appliances
+stove | sporák | Furniture & Appliances
+oven | trouba | Furniture & Appliances
+microwave | mikrovlnka | Furniture & Appliances
+washing machine | pračka | Furniture & Appliances
+door | dveře | House Parts
+window | okno | House Parts
+roof | střecha | House Parts
+garden | zahrada | House Parts
+garage | garáž | House Parts
+stairs | schody | House Parts
+wall | stěna | House Parts
+ceiling | strop | House Parts
+floor | podlaha | House Parts
+key | klíč | Household Items
+lock | zámek | Household Items
+broom | koště | Household Items
+cloth, rag | hadřík | Household Items
+vacuum cleaner | vysavač | Household Items
+dishes | nádobí | Household Items
+plate | talíř | Household Items
+glass | sklenice | Household Items
+mug/cup | hrnek | Household Items
+cutlery | příbor | Household Items
+head | hlava | Body Parts
+hair | vlasy | Body Parts
+forehead | čelo | Body Parts
+eye / eyes | oko / oči | Body Parts
+eyebrow | obočí | Body Parts
+eyelash | řasa | Body Parts
+nose | nos | Body Parts
+ears | uši | Body Parts
+face / cheek | tvář | Body Parts
+mouth | ústa | Body Parts
+lips | rty | Body Parts
+tooth / teeth | zub / zuby | Body Parts
+tongue | jazyk | Body Parts
+chin | brada | Body Parts
+beard | vousy | Body Parts
+neck | krk | Body Parts
+shoulder | rameno | Body Parts
+arm | paže | Body Parts
+bow | loket | Body Parts
+hand | ruka | Body Parts
+finger | prst | Body Parts
+thumb | palec | Body Parts
+back | záda | Body Parts
+chest / breasts | prsa | Body Parts
+belly / stomach | břicho | Body Parts
+hip | bok | Body Parts
+buttocks | zadek | Body Parts
+leg | noha | Body Parts
+knee | koleno | Body Parts
+ankle | kotník | Body Parts
+foot | chodidlo | Body Parts
+toe | prst na noze | Body Parts
+heel | pata | Body Parts
+heart | srdce | Body Parts
+lungs | plíce | Body Parts
+stomach | žaludek | Body Parts
+liver | játra | Body Parts
+brain | mozek | Body Parts
+addition | sčítání | Maths
+subtraction | odčítání | Maths
+multiplication | násobení | Maths
+division | dělení | Maths
+plus | plus | Maths
+minus | mínus | Maths
+times | krát | Maths
+divided by | děleno | Maths
+equals | rovná se | Maths

@@ -1,0 +1,954 @@
+# title: My words, part 1
+# description: The first half of the word list in my workbook, in my order. English prompt, Czech answer; the hint gives the gender.
+enough | stačí / dost
+negotiation | vyjednávání
+contract | smlouva | feminine
+business | obchod | masculine
+deal | dohoda | feminine
+order | objednávka | feminine
+accounting | účetnictví
+superior | nadřízený | masculine
+company | podnik | masculine
+bonus | bonus | masculine
+salary | plat | masculine
+wage | plat | masculine
+president | prezident | masculine
+sale | prodej / výprodej | masculine
+IT department | oddělení IT
+business trip | obchodní cesta | feminine
+marketing | marketing | masculine
+department | oddělení
+industry | průmysl | masculine
+radio | rádio
+print | tisknout
+publish | vytisknout
+pamphlet | leták | masculine
+novel | román | masculine
+transmit | přenášet
+newspaper publisher | vydavatel tisku
+report | zpráva | feminine
+submit | podat
+news | zprávy | feminine
+magazine | časopis | masculine
+information | informace | feminine
+TV station | televizní stanice
+edit | editovat
+program | program / vysílat | masculine
+broadcast | program / vysílat | masculine
+Internet | internet | masculine
+channel | kanál | masculine
+media | média
+station | stanice | feminine
+printing | tisk | masculine
+boardroom | zasedací místnost
+chairman | předseda | masculine
+interpreter | tlumočník | masculine
+translator | překladatelka | feminine
+accountant | účetní | feminine
+lawyer | právník | masculine
+humorous | vtipný
+joke | vtipkovat
+impression | dojem | masculine
+way of thinking | způsob myšlení
+objection | námitka | feminine
+energetic | energický
+discussion | diskuze | feminine
+important | důležitý
+meeting | schůze | feminine
+disagree | nesouhlasit
+maintain | udržovat
+change | změnit / vyměnit / rozměnit / směnit | masculine
+decide | rozhodovat se
+oppose | oponovat
+agree | souhlasit
+announce | oznámit
+hear | slyšet
+hold a meeting | konat schůzi
+approve | schválit
+criticize | kritizovat
+put forward | vyjádřit
+support | podporovat
+plan | plánovat / plán | masculine
+believe | věřit
+research | výzkum | masculine
+request | žádost | feminine
+explain | vysvětlovat
+negotiate | vyjednávat
+meet | setkat se
+revise | opravit
+director | ředitel / režisér | masculine
+factory | továrna | feminine
+output | produkce | feminine
+workforce | pracovní síla
+employee | zaměstnanec | masculine
+material | materiál | masculine
+agriculture | zemědělství
+part | součástka | feminine
+machine | stroj | masculine
+cement | cement | masculine
+coal | uhlí
+gas | plyn | masculine
+textile | látka | feminine
+electricity | elektřina | feminine
+input | vstup | masculine
+fishing | rybaření
+tourism | turistika | feminine
+export | vyvážet
+import | dovážet
+car | auto / automobil | masculine
+automobile | auto / automobil | masculine
+decrease | snížit
+gasoline | benzín | masculine
+scarf | šála | feminine
+belt | opasek | masculine
+hat | klobouk | masculine
+glove | rukavice | feminine
+wristwatch | náramkové hodinky
+eyeglasses | brýle
+glasses | brýle
+earring | náušnice | feminine
+sunglasses | sluneční brýle
+necklace | náhrdelník | masculine
+watch | hodinky / dívat se
+umbrella | deštník | masculine
+hanger | ramínko
+cloth | látka | feminine
+coat | bunda | feminine
+jacket | bunda | feminine
+overcoat | kabát | masculine
+raincoat | pláštěnka | feminine
+sweat suit | tepláková souprava | feminine
+sweater | svetr | masculine
+vest | vesta | feminine
+jeans | džíny | feminine
+clothes | oblečení
+shirt | košile | feminine
+pants | kalhoty | feminine
+dress | šaty | masculine
+long-sleeved | s dlouhým rukávem
+short-sleeved | s krátkým rukávem
+pocket | kapsa | feminine
+button | knoflík | masculine
+elastic band | gumička | feminine
+sleeve | rukáv | masculine
+collar | límec | masculine
+clothing | oblečení
+T-shirt | tričko
+take off | sundat / odletět
+try on | zkoušet si
+put on | obléknout
+clash | bít se
+wash clothes | prát oblečení
+sew | šít
+mend | spravit
+knit | plést
+dye | barvit
+fit a garment | zkoušet oděv
+go with | hodit se
+match | hodit se / sirky | feminine
+wash | prát / umývat
+short | krátký / malý
+soft | měkký
+brand | značka | feminine
+size | velikost | feminine
+style | styl | masculine
+fashionable | módní
+loose | volné
+tight | těsný
+neat | upravený
+silk | hedvábí
+small (S) | malé (S)
+medium | střední (M)
+Large (L) | Velký (L)
+Extra Large (XL) | Extra velké (XL)
+handmade | ručně vyrobené
+cotton | bavlna | feminine
+wool | vlna | feminine
+linen | plátno
+necktie | kravata | feminine
+tie | kravata | feminine
+suit | oblek | masculine
+gown | šaty
+tuxedo | smoking | masculine
+sandal | sandál | masculine
+shoe | bota | feminine
+sock | ponožka | feminine
+sneaker | teniska | feminine
+boot | bota | feminine
+slipper | pantofel | masculine
+ring | prsten | masculine
+gold | zlato / zlatá
+silver | stříbro / stříbrná
+makeup | nalíčení
+lipstick | rtěnka | feminine
+eyeliner | maskara | feminine
+blush | růž | feminine
+nail polish | lak na nehty | masculine
+underwear | spodní prádlo
+undershirt | nátělník | masculine
+pajamas | pyžamo
+brassiere | podprsenka | feminine
+boxer shorts | trenýrky
+nightgown | pyžamo
+panties | kalhotky
+swimsuit | plavky | masculine
+blouse | halenka | feminine
+skirt | sukně | feminine
+mini-skirt | minisukně | feminine
+day | den | masculine
+week | týden | masculine
+month | měsíc | masculine
+year | rok | masculine
+holiday | svátek | masculine
+today | dnes
+tomorrow | zítra
+yesterday | včera
+day after tomorrow | pozítří
+calendar | kalendář | masculine
+day before yesterday | předevčírem
+second | vteřina / druhý | feminine
+hour | hodina | feminine
+minute | minuta | feminine
+AM | ráno
+noon | poledne
+midnight | půlnoc | feminine
+o'clock | hodin | feminine
+quarter to (hour) | třičtvrtě na
+half past | půl
+PM | odpoledne
+clock | hodiny | feminine
+quarter after (hour) | čtvrt na
+light | světlý / lehký
+black | černá
+brown | hnědá
+gray | šedá
+white | bílá
+purple | fialová
+red | červená
+green | zelená
+blue | modrá
+yellow | žlutá
+pink | růžová
+beige | béžová
+bright | jasný
+color | barva | feminine
+indigo | indigo
+orange | oranžová / pomeranč | masculine
+peach | broskvová / broskev | feminine
+dark | tmavá / tmavý
+receive | dostat
+can | moci
+search | hledat
+take | brát
+use | používat
+do | dělat
+go | jít
+come | přijít
+say | říct
+call | telefonovat
+laugh | smát se
+make | dělat
+see | vidět
+find | najít
+talk | mluvit
+give | dát
+rest | odpočívat
+feel | cítit se
+draw | kreslit
+want | chtít
+put | položit
+remember | vzpomenout si
+hold | držet
+finish | ukončit
+try | zkusit
+start | začít
+measure | změřit
+keep | držet
+become | stát se
+help | pomáhat
+learn | učit se
+move | pohybovat se / stěhovat se
+wait | čekat
+fear | bát se
+resemble | připomínat
+respect | respektovat
+thank | děkovat
+love | milovat
+need | potřebovat
+read | číst
+stand | stát
+miss | zmeškat
+enter | vejít
+happy | šťastný
+sad | smutný
+angry | rozzuřený
+far | daleký
+small | malý
+good | dobrý | masculine
+beautiful | krásný
+weak | slabý
+strong | silný
+ugly | škaredý
+funny | vtipný
+difficult | složitý
+easy | snadný
+bad | špatný
+clean | čistý / umývat
+dirty | špinavý
+near | blízký
+low | nízký
+high | vysoký
+boring | nudná
+exciting | vzrušující
+cheap | levné
+expensive | drahý
+busy | rušný / obsazeno
+kind | laskavá
+scary | strašidelný
+cold | studený / nachlazení / chladno
+interesting | zajímavé
+hot | horký / horko
+serious | vážná
+mean | zlý
+bored | znuděný
+tired | unavený
+disgusting | odporný
+delicious | lahodný
+relaxing | odpočinkový
+satisfied | spokojený
+calm | klidná
+warm | teplé / vřelý
+popular | oblíbený
+annoying | otravný
+wide | široký
+narrow | úzký
+hard | tvrdé
+cool | chladný / zajímavý
+dissatisfied | nespokojený
+painful | bolestivý
+insignificant | nevýznamný
+hopeful | nadějná
+shy | stydlivá
+nervous | nervózní / znepokojený
+excited | nadšený
+embarrassed | ztrapněný
+deep | hluboká
+shallow | mělký
+rich | bohatý
+poor | chudý
+famous | známý
+casual | neformální
+Nice to meet you. | Těší mě.
+How are you? | Jak se máš?
+I'm good. | Jsem v pořádku.
+Thank you! | Děkuji vám.
+What time is it? | Kolik je hodin?
+yes | ano
+No. | Ne.
+Awesome! | Skvělé!
+Delicious! | Vynikající!
+I like it. | To se mi líbí.
+I don't like it. | Nelíbí se mi to.
+Thanks. | Děkuji.
+I'm sorry. | Je mi líto.
+Don't worry. | Neobávejte se.
+No problem. | Bez problému.
+Excuse me. | S dovolením.
+It's okay. | To je v pořádku.
+Really? | Opravdu?
+I'm...(____). | Já jsem...(...)
+Please. | Prosím.
+Please forgive me. | Prosím odpusťte mi.
+I'd like... | Rád bych...
+I'd like to...(verb). | Rád bych...(sloveso).
+True. | pravda | feminine
+False. | špatný
+monitor | obrazovka | feminine
+keyboard | klávesnice / klávesy | feminine
+headphones | sluchátka
+printer | tiskárna | feminine
+laptop computer | notebook | masculine
+mouse | myš | feminine
+speaker | reproduktor | masculine
+webcam | webová kamera | feminine
+microphone | mikrofon | masculine
+desktop computer | stolní počítač | masculine
+turn on | zapnout
+turn off | vypnout
+eat out | jíst v restauraci
+telephone | telefonovat / telefon | masculine
+study | učit se / studovna | feminine
+work | pracovat
+attend | účastnit se / chodit na hodiny
+e-mail | poslat emailem / email | masculine
+surf the internet | surfovat na internetu
+cook | vařit / kuchař | masculine
+return | vrátit se / vrátit
+bathe | koupat se
+sleep | usínat
+relax | odpočívat
+shower | sprchovat se / přeháňka / sprcha | feminine
+exercise | cvičit / cvičení
+bath | koupel | feminine
+wake up | vzbudit se
+commute | dojíždět
+eat | jíst
+brush | čistit / kartáčovat
+leave | odejít
+brush one's teeth | čistit si zuby
+Monday | pondělí
+Tuesday | úterý
+Wednesday | středa | feminine
+Thursday | čtvrtek | masculine
+Friday | pátek | masculine
+Saturday | sobota | feminine
+Sunday | neděle | feminine
+front | předek | masculine
+back | zadní strana / záda
+east | východ
+west | západ | masculine
+north | sever | masculine
+south | jih | masculine
+outside | ven
+inside | uvnitř
+left | vlevo
+right | vpravo
+pound | libra | feminine
+mile | míle | feminine
+foot | stopa / chodidlo | feminine
+inch | palec | masculine
+liter | litr | masculine
+kilogram | kilogram | masculine
+centimeter | centimetr | masculine
+gram | gram | masculine
+meter | metr | masculine
+kilometer | kilometr | masculine
+credit card | kreditní karta | feminine
+check | šek | masculine
+coin | mince | feminine
+money | peníze
+debit card | debetní karta | feminine
+bill | bankovka / účet | feminine; masculine
+May | květen | masculine
+January | leden | masculine
+February | únor | masculine
+March | březen | masculine
+April | duben | masculine
+June | červen | masculine
+July | červenec | masculine
+August | srpen | masculine
+September | září
+October | říjen | masculine
+November | listopad | masculine
+December | prosinec | masculine
+zero | nula
+one | jedna
+two | dva | masculine
+three | tři
+four | čtyři
+five | pět
+six | šest
+seven | sedm
+eight | osm
+nine | devět
+ten | deset
+five hundred | pět set
+nine hundred ninety nine | devět set devadesát devět
+one hundred one | sto jedna
+four hundred | čtyři sta
+eight hundred | osm set
+two hundred | dvě stě
+three hundred | tři sta
+six hundred | šest set
+seven hundred | sedm set
+nine hundred | devět set
+eleven | jedenáct
+twelve | dvanáct
+thirteen | třináct
+fourteen | čtrnáct
+fifteen | patnáct
+sixteen | šestnáct
+seventeen | sedmnáct
+eighteen | osmnáct
+nineteen | devatenáct
+twenty | dvacet
+twenty-one | dvacet jedna
+twenty-two | dvacet dva
+thirty-three | třicet tři
+forty-four | čtyřicet čtyři
+fifty-five | padesát pět
+sixty-six | šedesát šest
+seventy-seven | sedmdesát sedm
+eighty-eight | osmdesát osm
+ninety-nine | devadesát devět
+one hundred | sto
+one thousand | tisíc
+two thousand | dva tisíce
+eight thousand | osm tisíc
+ten thousand | deset tisíc
+four thousand | čtyři tisíce
+five thousand | pět tisíc
+three thousand | tři tisíce
+six thousand | šest tisíc
+seven thousand | sedm tisíc
+nine thousand | devět tisíc
+one billion | miliarda
+one trillion | jeden bilion
+one hundred thousand | sto tisíc
+one million | milion
+one hundred billion | sto miliard
+ten billion | deset miliard
+one hundred million | sto milionů
+one hundred trillion | sto bilionů
+ten trillion | deset bilionů
+first | první
+third | třetí
+fourth | čtvrtý
+fifth | pátý
+sixth | šestý
+seventh | sedmý
+ninth | devátý
+tenth | desátý
+eighth | osmý
+checkered | čtverečkovaný
+polka dot | puntíkovaný
+pin-striped | proužkovaný
+dot | puntík | masculine
+solid | jednobarevný
+striped | pruhovaný
+plaid | kostkovaný
+wavy | vlnitý
+key | klíč | masculine
+driver's license | řidičský průkaz
+wallet | peněženka | feminine
+purse | kabelka | feminine
+identification | identifikace | feminine
+why | proč
+how | jak
+when | kdy
+where | kde
+what | co
+who | kdo
+what kind | jaký druh
+What's up? | Co se děje?
+What's your name? | Jak se jmenujete?
+What's your phone number? | Jaké je vaše telefonní číslo?
+What's your e-mail address? | Jaká je vaše emailová adresa?
+How old are you? | Kolik je vám let?
+Where are you from? | Odkud jste?
+Who is that? | Kdo je to?
+What is it? | Co je to?
+Where do you live? | Kde bydlíte?
+round | kulatý
+big | velký
+dense | hustý
+vast | rozsáhlý
+square | čtvercový / náměstí
+coarse | hrubý
+fine | jemný / pokuta | feminine
+heavy | těžký
+long | dlouhý
+cube | kostka | feminine
+receipt | stvrzenka | feminine
+present | dárek | masculine
+customer | zákaznice | feminine
+buy | nakupovat
+cost | stát
+discount | sleva | feminine
+salesperson | prodavačka | feminine
+cash | hotovost | feminine
+spend money | utratit peníze
+clothing store | obchod s oděvy
+department store | obchodní dům
+boutique | butik | masculine
+shoe store | obchod s obuví
+jewelry store | zlatnictví
+mall | hypermarket | masculine
+supermarket | supermarket | masculine
+sample | vzorek | masculine
+shopping | nakupování
+store | obchod | masculine
+market | trh | masculine
+price | cena | feminine
+coupon | kupón | masculine
+aisle | ulička | feminine
+bag | taška | feminine
+shopping cart | nákupní vozík | masculine
+plastic bag | igelitová taška | feminine
+computer | počítač | masculine
+laptop | notebook | masculine
+text | textovat
+Internet cafe | internetová kavárna
+Wi-Fi | Wi-Fi
+wireless | bezdrátové
+text message | textová zpráva
+Skype | Skype | masculine
+Yahoo! | Yahoo!
+iPhone | iPhone | masculine
+blog | blog | masculine
+social networking site | webová stránka společenské sítě
+Hotmail | Hotmail | masculine
+search engine | vyhledávač | masculine
+Internet access | přístup k internetu | masculine
+receiver | telefonní sluchátko
+fax | fax | masculine
+public phone | veřejný telefon
+IP phone | IP telefon | masculine
+cellular phone | mobilní telefon | masculine
+mobile phone | mobilní telefon | masculine
+local phone call | místní volání
+call a wrong number | vytočit špatné číslo
+dial | vytočit
+pick up | zvednout
+phone number | telefonní číslo
+operator | operátor | masculine
+long-distance call | dálkové volání
+evening | večer | masculine
+morning | ráno
+all day | celý den
+nighttime | noc | feminine
+daytime | den | masculine
+after | po
+from now on | od této chvíle
+before | před
+never | nikdy
+now | teď
+often | často
+usually | obvykle
+winter | zima | feminine
+summer | léto
+spring | jaro
+fall | podzim | masculine
+rain | déšť | masculine
+snow | sníh | masculine
+cloud | mrak | masculine
+heavy rain | silný déšť | masculine
+freeze | mrznout
+flood | povodeň | feminine
+typhoon | smršť | feminine
+weather report | předpověď počasí
+sunny | slunečno
+rainy | deštivý
+rainbow | duha | feminine
+lightning | blesk | masculine
+Celsius | Celsius | masculine
+Fahrenheit | Fahrenheit | masculine
+clear sky | jasno
+drizzle | mrholení
+temperature | teplota | feminine
+humid | vlhko
+humidity | vlhkost | feminine
+wind | vítr | masculine
+windy | větrno
+sleet | déšť se sněhem
+ice over | zamrznout
+thunder | hrom | masculine
+muggy | dusný
+fog | mlha | feminine
+thunderstorm | bouře | feminine
+hurricane | hurikán | masculine
+tornado | tornádo
+cloudy | zataženo
+below freezing | pod bodem mrazu
+wind chill | efektivní teplota | feminine
+below zero | pod nulou
+clear up | vyjasnit se
+extreme heat | extrémní horko
+frost | mráz | masculine
+become cloudy | zatáhnout se
+ice | náledí / led | masculine
+hail | krupobití | feminine
+cyclone | cyklón | masculine
+painting | obraz | masculine
+art | umění
+drawing | kresba | feminine
+sculpture | socha | feminine
+comedy | komedie | feminine
+book | kniha | feminine
+literature | literatura | feminine
+short story | krátká povídka | feminine
+writer | spisovatel / autor | masculine
+author | spisovatel / autor | masculine
+movie | film | masculine
+actor | herec | masculine
+actress | herečka | feminine
+story | příběh | masculine
+plot | děj | masculine
+pop music | populární hudba | feminine
+singer | zpěvák / zpěvačka | masculine; feminine
+music | hudba | feminine
+musical instrument | hudební nástroj | masculine
+opera | opera | feminine
+jazz | jazz | masculine
+rock 'n' roll | rokenrol | masculine
+classical music | klasická hudba | feminine
+rap music | rapová hudba | feminine
+band | hudební skupina | feminine
+guitar | kytara | feminine
+trumpet | trumpeta | feminine
+violin | housle
+piano | klavír
+flute | flétna | feminine
+trombone | trombón | masculine
+saxophone | saxofon | masculine
+drums | bubny | masculine
+harmonica | harmonika | feminine
+theater | divadlo
+musical | muzikál | masculine
+photo | fotografie / fotka | feminine
+photograph | fotografie / fotka | feminine
+photography | fotografování
+camera | fotoaparát | masculine
+enjoy | vychutnat
+hungry | hladový
+thirsty | žíznivý
+condiment | chuťová přísada | feminine
+garlic | česnek | masculine
+sugar | cukr | masculine
+salt | sůl | feminine
+vinegar | ocet | masculine
+chili pepper | čili paprička | feminine
+butter | máslo
+hot sauce | pálivá omáčka | feminine
+ketchup | kečup | masculine
+mustard | hořčice | feminine
+Tabasco sauce | tabasco
+pepper | pepř | masculine
+rice | rýže | feminine
+bread | chléb | masculine
+vegetable | zelenina | feminine
+seafood | mořské plody
+fish | ryba / rybařit | feminine
+beef | hovězí
+pork | vepřové
+chicken | kuře / slepice | feminine
+lamb | jehněčí / jehně
+cake | dort | masculine
+egg | vejce
+serve | servírovat
+mix | míchat
+chop | krájet
+mince | krájet nadrobno
+bake | péct
+grill | grilovat
+prepare | připravovat
+stir-fry | restovat
+fry | smažit
+roast | opékat
+cut | krájet / stříhat / říznout
+sautÃ© | zpěnit
+boil | vařit
+steam | spařit
+reheat | ohřát
+microwave | ohřát v mikrovlné troubě / mikrovlnná trouba | feminine
+barbecue | grilovat
+coffee | káva | feminine
+beer | pivo
+whiskey | whisky | feminine
+boiling water | vroucí voda | feminine
+fruit juice | ovocný džus | masculine
+soda | sodovka / limonáda | feminine
+pop | sodovka / limonáda | feminine
+milk | mléko
+black tea | černý čaj | masculine
+herb tea | bylinkový čaj | masculine
+tea | čaj | masculine
+caffe latte | káva laté | feminine
+wine | víno
+cocoa | kakao
+soft drink | nealkoholický nápoj | masculine
+juice | džus | masculine
+water | voda | feminine
+alcohol | alkohol | masculine
+chopsticks | hůlky | feminine
+eating utensil | příbor | masculine
+spoon | lžíce | feminine
+fork | vidlička | feminine
+knife | nůž | masculine
+steak knife | stejkový nůž | masculine
+carving knife | porcovací nůž
+hamburger | hamburger | masculine
+cheeseburger | cheeseburger | masculine
+pizza | pizza | feminine
+hot dog | hot dog | masculine
+salty | slaný
+taste | chuť / ochutnat | feminine
+sweet | sladký
+bitter | hořký
+spicy | kořeněný
+sour | kyselý
+wheat | obilí
+cooked rice | vařená rýže | feminine
+barley | kroupy | feminine
+meat | maso
+sweets | cukroví
+candy | sladkosti | feminine
+noodle | nudle | feminine
+fruit | ovoce
+apricot | meruňka | feminine
+banana | banán | masculine
+apple | jablko
+grape | hroznové víno
+watermelon | meloun | masculine
+grapefruit | grep | masculine
+pineapple | ananas | masculine
+melon | meloun | masculine
+tomato | rajče
+strawberry | jahoda | feminine
+fig | fík | masculine
+plum | švestka | feminine
+cherry | třešeň | feminine
+blueberry | borůvka | feminine
+prune | sušená švestka | feminine
+mango | mango
+lemon | citrón | masculine
+raspberry | malina | feminine
+cranberry | brusinka | feminine
+ginger | zázvor | masculine
+olive oil | olivový olej | masculine
+spice | koření
+sauce | omáčka | feminine
+vegetable oil | rostlinný olej
+sesame oil | sezamový olej
+ingredient | ingredience | feminine
+flour | mouka | feminine
+cooking oil | olej na vaření | masculine
+lunch | oběd | masculine
+dinner | večeře | feminine
+appetizer | předkrm | masculine
+entrÃ©e | hlavní chod | masculine
+main course | hlavní chod | masculine
+home cooking | domácí strava | feminine
+snack | občerstvení
+midnight snack | půlnoční občerstvení
+full | být plný
+dessert | zákusek | masculine
+course meal | jídlo s více chody
+buffet | bufet | masculine
+all-you-can-eat | všechno co sníte
+meal | jídlo
+nut | ořech | masculine
+peanut | arašíd | masculine
+cashew nut | oříšek kešú | masculine
+tip | spropitné
+waitress | servírka | feminine
+waiter | číšník | masculine
+maitre d' | vrchní | masculine
+chef | kuchař | masculine
+menu | jídelní lístek | masculine
+self-service | samoobsluha | feminine
+pitcher of water | džbán vody | masculine
+non-smoking | nekuřácký
+smoking | kuřácký
+order food | objednat jídlo
+fast food | fast food
+Western food | západní kuchyně | feminine
+Italian food | italské jídlo
+Chinese food | čínské jídlo
+ethnic food | etnické jídlo
+restaurant | restaurace | feminine
+cafÃ© | kavárna | feminine
+coffee shop | kavárna | feminine
+bar | bar | masculine
+shrimp | kreveta | feminine
+salmon | losos | masculine
+tuna | tuňák | masculine
+crab | krab | masculine
+lobster | humr | masculine
+ladle | naběračka | feminine
+toothpick | párátko
+dish | nádobí
+plate | talíř | masculine
+cup | šálek | masculine
+drinking glass | sklenice na pití | feminine
+coffee mug | hrnek na kávu | masculine
+teacup | šálek na čaj | masculine
+pitcher | džbán | masculine
+teapot | čajová konvice | feminine
+wine glass | sklenice na víno | feminine
+coffee pot | kávová konvice | feminine
+corn | kukuřice | feminine
+potato | brambor | masculine
+soybean | sojový bob | masculine
+sweet potato | sladký brambor | masculine
+carrot | mrkev | feminine
+turnip | tuřín | masculine
+onion | cibule | feminine
+mushroom | houba | feminine
+lettuce | salát | masculine
+cucumber | okurka | feminine
+cauliflower | květák | masculine
+cabbage | kapusta | feminine
+celery | celer | masculine
+eggplant | lilek | masculine
+bell pepper | paprika | feminine
+broccoli | brokolice | feminine
+spinach | špenát | masculine
+bean sprout | fazolový klíček | masculine
+ankle | kotník | masculine
+leg | noha | feminine
+head | hlava | feminine
+neck | krk | masculine
+arm | paže | feminine
+elbow | loket | masculine
+wrist | zápěstí
+hand | ruka | feminine
+finger | prst | masculine
+muscle | sval | masculine
+bone | kost | feminine
+backbone | páteř | feminine
+body | tělo
+stomach | žaludek | masculine
+knee | koleno
+skin | pleť | feminine
+blood | krev | feminine
+chest | hruď | feminine
+pull | táhnout
+squat | podřep | masculine
+gesture | gesto
+raise one's hand | zvednout ruku
+lift up | zvednout
+hang | viset
+dig | vykopat
+push | zmáčknout
+climb | šplhat
+shake one's head | potřást rukou
+sprain | vyvrtnutí | feminine
+twist | kroutit
+catch | chytit
+build | postava | feminine
+healthy | zdravý
+skinny | hubený
+tall | vysoký
+slim | štíhlý
+body type | typ těla | masculine
+figure | postava | feminine
+frame | postava | feminine
+thick | tlustý
+thin | hubený
+sweat | potit se / pot
+sneeze | kýchat
+saliva | slina | feminine
+hiccup | škytat
+urinate | močit
+pass gas | uprdnout se
+fart | prdět
+cry | plakat
+tear | slza
+pimple | uher
+cough | kašlat / kašel | masculine
+break out | mít akné
+defecate | vyprázdnit se
+breathe | dýchat
+spit | plivat
+face | obličej | masculine
+chin | brada | feminine
+ear | ucho
+forehead | čelo
+hair | vlasy | masculine
+blonde hair | blond vlasy | masculine
+black hair | černé vlasy | masculine
+brown hair | hnědé vlasy | masculine
+red hair | zrzavé vlasy | masculine
+mouth | ústa
+mustache | knír | masculine

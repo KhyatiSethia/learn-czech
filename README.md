@@ -2,7 +2,9 @@
 
 A small website for learning Czech, built with [VitePress](https://vitepress.dev) and deployed to GitHub Pages.
 
-- **Grammar notes** in `docs/grammar/`: 19 short pages from pronunciation and the seven cases to aspect, the conditional and spoken Czech.
+- **Grammar notes** in `docs/grammar/`: 19 short pages from pronunciation and the seven cases to aspect, the conditional and spoken Czech, plus my own notes and declension tables.
+- **Flashcards for the A2 permanent residency exam**: 3,377 cards covering every word on the official A1–A2 word list, each with its gender or aspect, an example sentence, a picture idea and audio. Spaced repetition decides which cards come back when; progress stays in the browser. The same cards download as an Anki deck, Quizlet files, a spreadsheet and a CSV.
+- **Exam & resources**: the official exam information, online and printable mock tests with audio, free books, dictionaries, YouTube channels and apps, and the sources behind the flashcards.
 - **Exercises** that feel more like a game than a workbook. Paste an exercise and its answer key straight from your workbook, press a button, and answer by tapping: pick the right form, or build the sentence from word tiles. Typing is optional. Missed questions come back a few turns later; you earn XP, a day streak and up to three stars per set.
 - **Audio** on every question and answer, plus a **Listen** page where you paste any Czech or English text and hear it read aloud, sentence by sentence. The voices come from your browser and device, so it needs no server and no key.
 - **A tutor chat** that explains Czech in English and runs offline: a small language model in your browser (WebLLM, WebGPU) or, if you prefer, your own [Ollama](https://ollama.com).
@@ -15,7 +17,7 @@ You need Node 22 or newer.
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm test         # unit tests for parsing, grading, speech helpers and the exercise engine
+npm test         # unit tests for parsing, grading, speech helpers, the exercise engine and the flashcards
 npm run build    # static site in docs/.vitepress/dist
 ```
 
@@ -56,6 +58,20 @@ Jsem z ___. (Německo) | Německa | genitive, after z
 - Answers of three or more words also become sentence-building puzzles.
 - The separator (`|`, tab, `;`, `,`, `=>` or `::`) is detected automatically. Czech text from an old Windows CSV (Windows-1250) is converted for you.
 
+## The flashcards
+
+The cards live in `docs/public/flashcards/cards.json` and are loaded when the Flashcards page opens; after the first visit they also work offline. The downloadable versions are in `docs/public/downloads/`:
+
+| File | For |
+| --- | --- |
+| `Czech_A1-A2_residency_vocabulary.apkg` | Anki: decks A1 and A2, each split into 25 topics, cards in both directions |
+| `Czech_A1-A2_Quizlet_by_topic.zip` | Quizlet: one import file per level and topic (term and definition separated by a tab) |
+| `Czech_A1-A2_residency_vocabulary.xlsx` | Excel, Numbers, Google Sheets: all words plus one sheet per topic |
+| `Czech_A1-A2_vocabulary.csv` | Any other app (UTF-8) |
+| `Czech_Language_Web.xlsx` | My own learning workbook (grammar notes, word lists, app notes, links) |
+
+The vocabulary comes from the official word list for the exam (*Referenční popis*, NÚV 2014) plus 353 everyday words from the 2025–2026 official preparation materials. The full list of sources is on the Exam & resources page (`docs/resources.md`).
+
 ## The tutor
 
 | Option | Where it runs | Needs |
@@ -71,14 +87,18 @@ Model files are downloaded once from the model host and cached by the browser; a
 docs/
   index.md, tutor.md       home page and tutor guide
   listen.md                the text reader (read any text aloud)
+  resources.md             exam information, mock tests, free books, links and sources
   grammar/                 grammar notes (add pages here and in the sidebar in config.ts)
   practice/                the exercise studio page
-  decks/                   exercise sets that ship with the site
+  flashcards/              the flashcards page
+  decks/                   exercise sets that ship with the site (08–11 come from my workbook)
+  public/flashcards/       the flashcard data (cards.json)
+  public/downloads/        Anki, Quizlet, spreadsheet and CSV versions of the cards, and my workbook
   .vitepress/
     config.ts              site config, base path, offline caching
     theme/
       components/          exercise studio, game, importer, text reader, tutor drawer
-      lib/                 parsers (rows and workbook pages), grader, session engine, speech, storage, tutor backends
+      lib/                 parsers (rows and workbook pages), grader, session engine, flashcard scheduler, speech, storage, tutor backends
 tests/                     vitest unit tests
 ```
 

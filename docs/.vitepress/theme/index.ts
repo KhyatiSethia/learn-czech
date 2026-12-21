@@ -10,6 +10,7 @@ import Layout from './Layout.vue'
 import ExerciseStudio from './components/ExerciseStudio.vue'
 import DiaText from './components/DiaText.vue'
 import TextReader from './components/TextReader.vue'
+import FlashcardStudio from './components/FlashcardStudio.vue'
 
 export default {
   extends: DefaultTheme,
@@ -18,5 +19,6 @@ export default {
     app.component('ExerciseStudio', ExerciseStudio)
     app.component('DiaText', DiaText)
     app.component('TextReader', TextReader)
+    app.component('FlashcardStudio', FlashcardStudio)
   },
 } satisfies Theme
